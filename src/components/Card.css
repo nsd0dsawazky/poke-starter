@@ -1,0 +1,9 @@
+.pk-card {
+  width: 100%;
+  background-color: var(--color-gray-light);
+  border-radius: 1rem;
+  border: 2px solid var(--color-gray-dark);
+  box-shadow: 0px 4px 8px 2px
+    color-mix(in srgb, var(--color-gray-dark) 60%, transparent);
+  padding: 1.5rem;
+}

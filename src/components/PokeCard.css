@@ -1,0 +1,27 @@
+.pk-poke-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pk-poke-card__image {
+  width: 60px;
+  height: auto;
+}
+
+.pk-poke-card__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  h2 {
+    font-size: 1.25rem;
+    margin: 0;
+  }
+
+  p {
+    font-size: 0.875rem;
+    margin: 0.25rem 0 0;
+  }
+}
